@@ -404,6 +404,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://defang.io/favicon.png" height="14" /> [DefangLabs/defang](https://github.com/DefangLabs/defang) - CLI and MCP server for building and deploying Docker Compose-compatible projects to your own AWS, GCP, or DigitalOcean account.
 
 <br />
+- [Vortex Zero](https://vortexzero.com/mcp) - Free zero-auth Remote MCP server (`https://vortexzero.com/mcp`) with 37 web dev, Chromium UX/SEO/AEO audit, and drop-in SaaS replacement tools.
 
 ## 📊 <a name="data-visualization"></a>Data Visualization
 
